@@ -1,0 +1,15 @@
+# Stadium.WBSps.ca
+
+The **STADIUM** of the Ward-Beck XTM (the footer's MIX drop-up): like the STAGE, a place to mix in, here an oval bowl,
+the field mown in stripes, the stands rising round it, the listener on the centre spot facing FRONT.
+
+| | |
+|---|---|
+| Where a position stands | Panned as the [ARENA](https://github.com/WardBeckSystems/Arena.WBSps.ca): the angle round the centre spot is its direction, the distance how much it is only there. And how far away it stands is how **late** it is heard: sound crossing a 120 × 80 m bowl at 343 m/s, up to about 0.17 s at the far end (shown in ms while it is moved). Moved while it plays, its lateness glides: you hear it walk. |
+| How tall it stands | How loud: flat = OFF … +10 dB. |
+
+The rack is ten modules: the STADIUM eight wide (M456), the POSITION picked (M456B) and the MASTER (M477).
+`web/index.ts` is the place; the rack, faces and hand are the XTM's venue kit (`src/modules/venue`). The Audio Tap
+mixes (`apps/venues`, `/api/stadium`) to `wbs-stadium-mix`, with its own AES67 transmitter.
+
+Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
