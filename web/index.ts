@@ -9,7 +9,7 @@
  *                             it is moved). Moved while it plays, its lateness glides: you hear it walk.
  *   how tall it stands        how loud (flat = OFF … +10 dB)
  *
- * The TAP mixes (apps/venues, /api/stadium) to wbs-stadium-mix. The rack, the faces and the hand are the venue kit
+ * The TAP mixes (Stage.WBSps.ca/rust/venues, /api/stadium) to wbs-stadium-mix. The rack, the faces and the hand are the venue kit
  * (src/modules/venue): this is the place.
  */
 
