@@ -17,10 +17,10 @@
  * Why a separate file: each place is its own module repo. Used by: src/app.ts (StadiumView).
  */
 
-import { PlaceView } from '../../src/modules/venue/view';
-import type { Place, V3, Draw } from '../../src/modules/venue/set';
-import { textPic } from '../../src/modules/venue/glow-pics';
-import type { Format } from '../../src/modules/venue/client';
+import { PlaceView } from '../../../../src/modules/venue/view';
+import type { Place, V3, Draw } from '../../../../src/modules/venue/set';
+import { textPic } from '../../../../src/modules/venue/glow-pics';
+import type { Format } from '../../../../src/modules/venue/client';
 
 /** The half length (across the screen) and half width (into it) of the field, and its centre, in drawing metres. */
 const A = 10, B = 6.5, ZC = 9.5;
