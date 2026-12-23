@@ -49,7 +49,7 @@ const lateMilliseconds = (panAcross: number, panDepth: number) => (Math.hypot(pa
 
 /** The STADIUM place. Why: the venue kit draws and pans from it. */
 export const STADIUM: Place = {
-  key: 'stadium', name: 'STADIUM', camY: 14, z0: 16, hmax: 3.4, r: 0.5, format0: '5.1',
+  key: 'stadium', name: 'STADIUM', cameraHeight: 14, cameraDepth: 16, hmax: 3.4, radius: 0.5, format0: '5.1',
   fit: [[-HALF_LENGTH * 1.55, 0, CENTRE_DEPTH], [HALF_LENGTH * 1.55, 0, CENTRE_DEPTH], [0, 6, CENTRE_DEPTH + HALF_WIDTH * 1.55], [0, -0.3, CENTRE_DEPTH - HALF_WIDTH * 1.55]],
   // The pan depth goes along the width of the field (into the screen), the pan across along its length.
   home: (positionIndex) => (positionIndex < 4 ? ring(positionIndex, 4, 0.25, 0.125) : positionIndex < 10 ? ring(positionIndex - 4, 6, 0.55, 0) : ring(positionIndex - 10, 6, 0.88, 1 / 12)),
@@ -58,7 +58,7 @@ export const STADIUM: Place = {
   fromWorld: (worldAcross, worldDepth) => [worldAcross / HALF_LENGTH, (worldDepth - CENTRE_DEPTH) / HALF_WIDTH],
   speakers: (format) => AZIMUTHS[format].map(([speakerName, azimuth, channel]) => { const angle = (azimuth * Math.PI) / 180; return [speakerName, Math.sin(angle) * HALF_LENGTH * 1.18, 4.6, CENTRE_DEPTH + Math.cos(angle) * HALF_WIDTH * 1.18, channel]; }),
   moving: (position) => `${Math.round(lateMilliseconds(position.x, position.y))} ms`,
-  drawFloor: ({ g: context, poly: polygon, P: project, c: colours, font, dpr: devicePixelRatio, ppm: pixelsPerMetre }: Draw) => {
+  drawFloor: ({ context: context, polygon: polygon, project: project, colours: colours, font, pixelRatio: devicePixelRatio, ppm: pixelsPerMetre }: Draw) => {
     // The stands, from the top tier down, and the track around the field.
     for (let tier = 6; tier >= 1; tier--) polygon(oval(1.08 + 0.07 * tier, 0.6 * tier), tier % 2 ? colours.seat : colours.edge);
     polygon(oval(1.08, 0.3), colours.edge);
