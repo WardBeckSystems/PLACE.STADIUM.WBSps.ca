@@ -19,7 +19,7 @@
 
 import { PlaceView } from '../../../../src/modules/venue/view';
 import type { Place, V3, Draw } from '../../../../src/modules/venue/set';
-import { textPic } from '../../../../src/modules/venue/glow-pics';
+import { textPicture } from '../../../../src/modules/venue/glow-pics';
 import type { Format } from '../../../../src/modules/venue/client';
 
 /** The half length (across the screen) and half width (into it) of the field, and its centre, in drawing metres. */
@@ -88,7 +88,7 @@ export const STADIUM: Place = {
     context.beginPath(); context.moveTo(noseAcross, noseDown); context.lineTo(headAcross - headRadius * 0.5, headDown - headRadius * 0.1); context.lineTo(headAcross + headRadius * 0.5, headDown - headRadius * 0.1); context.closePath(); context.fill();
     const [frontAcross, frontDown] = project([0, 0.4, CENTRE_DEPTH + HALF_WIDTH * 1.06]);
     // A picture (#106): while the camera moves the floor is drawn on the set's canvas, where a text restyles the page.
-    textPic(context, 'FRONT', frontAcross, frontDown, font(0.7 * pixelsPerMetre(CENTRE_DEPTH + HALF_WIDTH)), colours.ink, 'bottom');
+    textPicture(context, 'FRONT', frontAcross, frontDown, font(0.7 * pixelsPerMetre(CENTRE_DEPTH + HALF_WIDTH)), colours.ink, 'bottom');
   },
 };
 
