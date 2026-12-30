@@ -9,7 +9,7 @@
  *                             moves). When it moves while it plays, its delay glides: you hear it walk.
  *   how tall it stands        How loud (flat = OFF … +10 decibels).
  *
- * The TAP mixes (SUB MODULE - PLACE.STAGE.WBSps.ca/rust/venues, /api/stadium) to wbs-stadium-mix. The rack, the faces and the hand
+ * The TAP mixes (SUB MODULE - ENGINE.PLACE.WBSps.ca/rust/venues, /api/stadium) to wbs-stadium-mix. The rack, the faces and the hand
  * are the venue kit (src/modules/venue). This file is the place.
  *
  * Why: the user asked for it (user, 2026-12-06: "and stadium").
